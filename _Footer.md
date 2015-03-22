@@ -1,1 +1,1 @@
-(Marconi Media Group)[http://marconimedia.com/]
+[Marconi Media Group](http://marconimedia.com/)
