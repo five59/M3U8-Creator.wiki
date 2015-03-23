@@ -5,3 +5,11 @@
 * [Installation](Install)
 * Usage
 * Project Roadmap
+
+## Web App Screen Shots
+![Admin](ViewAdmin.png)
+![Playlist](ViewDocFile.png)
+
+## Rendering in Kodi
+![Kodi Channel View](KodiChannels.png)
+![Kodi EPG](KodiEPG.png)
