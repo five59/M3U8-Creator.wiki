@@ -7,9 +7,9 @@
 * Project Roadmap
 
 ## Web App Screen Shots
-![Admin](ViewAdmin.png)
-![Playlist](ViewDocFile.png)
+![Admin](https://github.com/MarconiMediaGroup/M3U8-Creator/wiki/ViewAdmin.png)
+![Playlist](https://github.com/MarconiMediaGroup/M3U8-Creator/wiki/ViewDocFile.png)
 
 ## Rendering in Kodi
-![Kodi Channel View](KodiChannels.png)
-![Kodi EPG](KodiEPG.png)
+![Kodi Channel View](https://github.com/MarconiMediaGroup/M3U8-Creator/wiki/KodiChannels.png)
+![Kodi EPG](https://github.com/MarconiMediaGroup/M3U8-Creator/wiki/KodiEPG.png)
