@@ -5,7 +5,7 @@
 * [Installation](Install)
 * Usage
 * [Project Roadmap](https://github.com/MarconiMediaGroup/M3U8-Creator/milestones)
-* Releases
+* [Releases](https://github.com/MarconiMediaGroup/M3U8-Creator/releases)
 
 ## Web App Screen Shots
 ![Admin](https://github.com/MarconiMediaGroup/M3U8-Creator/wiki/ViewAdmin.png)
