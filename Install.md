@@ -1,5 +1,3 @@
-# Installation
-
 To run this app, you will need to have Python 2.7.x. It hasn't been tested with Python 3, but it may work. It has been tested against Python 2.7.6.
 
 If you don't already, have it installed, [install PIP](http://pip.readthedocs.org/en/latest/installing.html). Then, navigate to the directory you wish to install the app to, and execute the following:
